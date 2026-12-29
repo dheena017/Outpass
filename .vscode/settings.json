@@ -1,9 +1,46 @@
 {
   "css.lint.unknownAtRules": "ignore",
-  "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/Scripts/python.exe",
-  "python.analysis.venvPath": "${workspaceFolder}/backend",
-  "python.analysis.venv": "venv",
+  "editor.tabSize": 2,
+  "files.eol": "\n",
+  "typescript.tsdk": "client/node_modules/typescript/lib",
+  "python.defaultInterpreterPath": "python",
   "python.analysis.extraPaths": [
-    "./backend"
-  ]
+    "${workspaceFolder}",
+    "${workspaceFolder}/server"
+  ],
+  "python.autoComplete.extraPaths": [
+    "${workspaceFolder}",
+    "${workspaceFolder}/server"
+  ],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/*.pyo": true,
+    "**/*.pyd": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true,
+    "**/.mypy_cache": true,
+    "**/.tsbuildinfo": true,
+    "**/*.tsbuildinfo": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.venv": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/release": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/.venv/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/release/**": true,
+    "**/__pycache__/**": true,
+    "**/*.pyc": true
+  }
 }

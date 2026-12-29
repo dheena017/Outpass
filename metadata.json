@@ -1,0 +1,47 @@
+{
+  "name": "Outpass Management System",
+  "description": "Digital hostel student permission, warden gate pass authorization, and leave approval tracking system.",
+  "features": [
+    "Student digital gate pass and leave request submission portal with mobile PWA",
+    "Warden administrative review, parent SMS verification, and approval workflow",
+    "Dynamic QR-code generation for security guard exit and entry validation",
+    "Real-time student status tracking (In Campus / On Leave / Overdue Alert)",
+    "Full SQLite relational persistence with SQLAlchemy 2.0 ORM models",
+    "Automated audit logs capturing all gate entries and warden decisions"
+  ],
+  "techStack": {
+    "client": [
+      "React 19",
+      "Vite 8",
+      "Tailwind CSS v4"
+    ],
+    "server": [
+      "Python FastAPI",
+      "Uvicorn"
+    ],
+    "database": [
+      "SQLite (server/data/outpass.db)"
+    ],
+    "ai": []
+  },
+  "commands": {
+    "menu": "npm start",
+    "development": "node scripts/run.cjs dev",
+    "client": "node scripts/run.cjs dev:client",
+    "server": "node scripts/run.cjs dev:server",
+    "build": "node scripts/run.cjs build",
+    "preview": "node scripts/run.cjs preview",
+    "typecheck": "node scripts/run.cjs typecheck",
+    "lint": "node scripts/run.cjs lint",
+    "test": "node scripts/run.cjs test",
+    "installPython": "node scripts/run.cjs install:python",
+    "clean": "node scripts/run.cjs clean"
+  },
+  "localServices": {
+    "client": "http://localhost:5174",
+    "server": "http://localhost:8001",
+    "apiDocs": "http://localhost:8001/api/docs",
+    "healthCheck": "http://localhost:8001/api/health"
+  },
+  "requestFramePermissions": []
+}

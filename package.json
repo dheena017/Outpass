@@ -1,10 +1,17 @@
 {
-  "name": "outpass-system",
+  "name": "outpass",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "frontend": "npm run dev --prefix frontend",
-    "backend": "python run_backend.py",
-    "dev": "python run_dev.py"
+    "start": "node scripts/run.cjs",
+    "dev": "node scripts/run.cjs"
+  },
+  "run": {
+    "typecheckProject": "client/tsconfig.json",
+    "cleanPaths": [
+      "client/dist"
+    ],
+    "serverPort": 8001,
+    "clientPort": 5174
   }
 }
